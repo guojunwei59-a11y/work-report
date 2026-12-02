@@ -1,7 +1,7 @@
 {
   "enabled": true,
-  "day": "2026-12-01",
-  "generatedAt": "2026-12-01T07:06:41.448Z",
+  "day": "2026-12-02",
+  "generatedAt": "2026-12-02T08:07:11.983Z",
   "enabledAt": "2026-10-19T19:21:53.062Z",
   "entry": "https://ai-zoo-observer.workers-bridge.workers.dev/",
   "retentionDays": 90,
@@ -14,7 +14,7 @@
       "kind": "search",
       "verification": "official-ip-and-ua",
       "requests": 1,
-      "lastSeen": "2026-11-30T21:10:20.496Z",
+      "lastSeen": "2026-12-02T05:10:56.586Z",
       "category": "B"
     }
   ],
@@ -22,8 +22,8 @@
     {
       "company": "openai",
       "kind": "search",
-      "requests": 64,
-      "lastSeen": "2026-11-30T21:10:20.496Z"
+      "requests": 66,
+      "lastSeen": "2026-12-02T05:10:56.586Z"
     },
     {
       "company": "openai",
@@ -46,12 +46,36 @@
   ],
   "daily": [
     {
-      "day": "2026-12-01",
+      "day": "2026-12-02",
       "crawler": "OAI-SearchBot",
       "kind": "search",
       "verification": "official-ip-and-ua",
       "requests": 1,
       "category": "B"
+    },
+    {
+      "day": "2026-12-01",
+      "crawler": "OAI-SearchBot",
+      "kind": "search",
+      "verification": "official-ip-and-ua",
+      "requests": 2,
+      "category": "B"
+    },
+    {
+      "day": "2026-12-01",
+      "crawler": "meta-externalagent",
+      "kind": "training",
+      "verification": "unverified",
+      "requests": 23,
+      "category": "D"
+    },
+    {
+      "day": "2026-12-01",
+      "crawler": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "requests": 23,
+      "category": "E"
     },
     {
       "day": "2026-11-30",
@@ -416,16 +440,511 @@
       "kind": "search",
       "verification": "official-ip-and-ua",
       "path": "/robots.txt",
-      "requests": 64,
+      "requests": 66,
       "firstSeen": "2026-10-19T20:48:05.981Z",
-      "lastSeen": "2026-11-30T21:10:20.496Z",
+      "lastSeen": "2026-12-02T05:10:56.586Z",
       "category": "B"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-10-21/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:19.747Z",
+      "lastSeen": "2026-12-01T10:54:19.747Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-10-22/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:11.748Z",
+      "lastSeen": "2026-12-01T10:54:11.748Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-10-24/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:27.758Z",
+      "lastSeen": "2026-12-01T10:54:27.758Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-10-25/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:35.827Z",
+      "lastSeen": "2026-12-01T10:54:35.827Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-10-26/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:41.695Z",
+      "lastSeen": "2026-12-01T10:54:41.695Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-10-28/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:39.674Z",
+      "lastSeen": "2026-12-01T10:54:39.674Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-10-30/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:49.776Z",
+      "lastSeen": "2026-12-01T10:54:49.776Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-10-31/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:05.739Z",
+      "lastSeen": "2026-12-01T10:54:05.739Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-11-01/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:15.707Z",
+      "lastSeen": "2026-12-01T10:54:15.707Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-11-02/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:37.746Z",
+      "lastSeen": "2026-12-01T10:54:37.746Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-11-04/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:21.727Z",
+      "lastSeen": "2026-12-01T10:54:21.727Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-11-05/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:33.690Z",
+      "lastSeen": "2026-12-01T10:54:33.690Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-11-06/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:43.746Z",
+      "lastSeen": "2026-12-01T10:54:43.746Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-11-08/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:23.768Z",
+      "lastSeen": "2026-12-01T10:54:23.768Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-11-11/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:25.731Z",
+      "lastSeen": "2026-12-01T10:54:25.731Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-11-12/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:45.847Z",
+      "lastSeen": "2026-12-01T10:54:45.847Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-11-14/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:17.672Z",
+      "lastSeen": "2026-12-01T10:54:17.672Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-11-16/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:13.673Z",
+      "lastSeen": "2026-12-01T10:54:13.673Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-11-21/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:29.720Z",
+      "lastSeen": "2026-12-01T10:54:29.720Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-11-22/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:31.646Z",
+      "lastSeen": "2026-12-01T10:54:31.646Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-11-26/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:09.698Z",
+      "lastSeen": "2026-12-01T10:54:09.698Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-11-27/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:07.726Z",
+      "lastSeen": "2026-12-01T10:54:07.726Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-11-28/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:47.769Z",
+      "lastSeen": "2026-12-01T10:54:47.769Z",
+      "category": "D"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/",
+      "requests": 2,
+      "firstSeen": "2026-12-01T10:52:16.091Z",
+      "lastSeen": "2026-12-01T10:53:09.744Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:53:07.695Z",
+      "lastSeen": "2026-12-01T10:53:07.695Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-10-20/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:53:57.665Z",
+      "lastSeen": "2026-12-01T10:53:57.665Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-10-23/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:53:43.715Z",
+      "lastSeen": "2026-12-01T10:53:43.715Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-10-27/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:53:31.655Z",
+      "lastSeen": "2026-12-01T10:53:31.655Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-10-29/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:53:51.701Z",
+      "lastSeen": "2026-12-01T10:53:51.701Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-11-07/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:53:53.757Z",
+      "lastSeen": "2026-12-01T10:53:53.757Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-11-09/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:53:49.804Z",
+      "lastSeen": "2026-12-01T10:53:49.804Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-11-13/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:53:33.674Z",
+      "lastSeen": "2026-12-01T10:53:33.674Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-11-15/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:53:41.688Z",
+      "lastSeen": "2026-12-01T10:53:41.688Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-11-17/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:53:59.658Z",
+      "lastSeen": "2026-12-01T10:53:59.658Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-11-18/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:53:45.623Z",
+      "lastSeen": "2026-12-01T10:53:45.623Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-11-19/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:53:37.695Z",
+      "lastSeen": "2026-12-01T10:53:37.695Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-11-20/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:53:35.755Z",
+      "lastSeen": "2026-12-01T10:53:35.755Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-11-23/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:53:39.789Z",
+      "lastSeen": "2026-12-01T10:53:39.789Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-11-24/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:54:01.656Z",
+      "lastSeen": "2026-12-01T10:54:01.656Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-11-25/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:53:55.703Z",
+      "lastSeen": "2026-12-01T10:53:55.703Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-11-29/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:53:11.797Z",
+      "lastSeen": "2026-12-01T10:53:11.797Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-11-30/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:53:13.712Z",
+      "lastSeen": "2026-12-01T10:53:13.712Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-12-01/",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:53:15.688Z",
+      "lastSeen": "2026-12-01T10:53:15.688Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/robots.txt",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:53:05.735Z",
+      "lastSeen": "2026-12-01T10:53:05.735Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/sitemap.xml",
+      "requests": 1,
+      "firstSeen": "2026-12-01T10:53:47.747Z",
+      "lastSeen": "2026-12-01T10:53:47.747Z",
+      "category": "E"
     }
   ],
   "comparison": {
     "baselineAt": "2026-10-19T23:48:21.426Z",
     "before": 3,
-    "additional": 63,
+    "additional": 65,
     "note": "基线后已记录的增量；不证明由 SEO 引起，也不证明主动发现。"
   },
   "firstSeenNote": "首次时间仅在保留期内、且原记录具备首次字段时提供；旧记录缺失不反推。"
