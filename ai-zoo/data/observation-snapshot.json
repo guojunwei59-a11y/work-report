@@ -1,20 +1,29 @@
 {
   "enabled": true,
   "day": "2026-12-05",
-  "generatedAt": "2026-12-04T19:16:36.242Z",
+  "generatedAt": "2026-12-05T03:42:19.322Z",
   "enabledAt": "2026-10-19T19:21:53.062Z",
   "entry": "https://ai-zoo-observer.workers-bridge.workers.dev/",
   "retentionDays": 90,
-  "verifiedTypes": 0,
-  "verifiedRequests": 0,
+  "verifiedTypes": 1,
+  "verifiedRequests": 1,
   "crawlers": [
+    {
+      "crawler": "OAI-SearchBot",
+      "company": "openai",
+      "kind": "search",
+      "verification": "official-ip-and-ua",
+      "requests": 1,
+      "lastSeen": "2026-12-04T21:12:33.274Z",
+      "category": "B"
+    },
     {
       "crawler": "unknown",
       "company": "unknown",
       "kind": "unknown",
       "verification": "unverified",
-      "requests": 41,
-      "lastSeen": "2026-12-04T19:16:03.153Z",
+      "requests": 47,
+      "lastSeen": "2026-12-04T21:34:47.601Z",
       "category": "E"
     }
   ],
@@ -22,8 +31,8 @@
     {
       "company": "openai",
       "kind": "search",
-      "requests": 69,
-      "lastSeen": "2026-12-04T05:12:10.280Z"
+      "requests": 70,
+      "lastSeen": "2026-12-04T21:12:33.274Z"
     },
     {
       "company": "openai",
@@ -35,17 +44,30 @@
   "activeDays": [
     {
       "company": "openai",
-      "days": 6
+      "days": 7
     }
   ],
-  "topPages": [],
+  "topPages": [
+    {
+      "path": "/robots.txt",
+      "requests": 1
+    }
+  ],
   "daily": [
+    {
+      "day": "2026-12-05",
+      "crawler": "OAI-SearchBot",
+      "kind": "search",
+      "verification": "official-ip-and-ua",
+      "requests": 1,
+      "category": "B"
+    },
     {
       "day": "2026-12-05",
       "crawler": "unknown",
       "kind": "unknown",
       "verification": "unverified",
-      "requests": 41,
+      "requests": 47,
       "category": "E"
     },
     {
@@ -483,9 +505,9 @@
       "kind": "search",
       "verification": "official-ip-and-ua",
       "path": "/robots.txt",
-      "requests": 69,
+      "requests": 70,
       "firstSeen": "2026-10-19T20:48:05.981Z",
-      "lastSeen": "2026-12-04T05:12:10.280Z",
+      "lastSeen": "2026-12-04T21:12:33.274Z",
       "category": "B"
     },
     {
@@ -790,6 +812,17 @@
       "company": "unknown",
       "kind": "unknown",
       "verification": "unverified",
+      "path": "/history/2026-10-21/",
+      "requests": 1,
+      "firstSeen": "2026-12-04T19:46:16.181Z",
+      "lastSeen": "2026-12-04T19:46:16.181Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
       "path": "/history/2026-10-22/",
       "requests": 1,
       "firstSeen": "2026-12-04T18:33:27.443Z",
@@ -805,6 +838,17 @@
       "requests": 2,
       "firstSeen": "2026-12-01T10:53:43.715Z",
       "lastSeen": "2026-12-04T18:11:07.184Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-10-24/",
+      "requests": 1,
+      "firstSeen": "2026-12-04T19:30:12.979Z",
+      "lastSeen": "2026-12-04T19:30:12.979Z",
       "category": "E"
     },
     {
@@ -955,6 +999,17 @@
       "company": "unknown",
       "kind": "unknown",
       "verification": "unverified",
+      "path": "/history/2026-11-08/",
+      "requests": 1,
+      "firstSeen": "2026-12-04T19:30:21.621Z",
+      "lastSeen": "2026-12-04T19:30:21.621Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
       "path": "/history/2026-11-09/",
       "requests": 2,
       "firstSeen": "2026-12-01T10:53:49.804Z",
@@ -1066,9 +1121,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-20/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-01T10:53:35.755Z",
-      "lastSeen": "2026-12-01T10:53:35.755Z",
+      "lastSeen": "2026-12-04T19:19:58.749Z",
       "category": "E"
     },
     {
@@ -1099,9 +1154,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-23/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-01T10:53:39.789Z",
-      "lastSeen": "2026-12-01T10:53:39.789Z",
+      "lastSeen": "2026-12-04T19:19:16.575Z",
       "category": "E"
     },
     {
@@ -1165,9 +1220,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-29/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-01T10:53:11.797Z",
-      "lastSeen": "2026-12-04T19:03:13.416Z",
+      "lastSeen": "2026-12-04T21:34:47.601Z",
       "category": "E"
     },
     {
@@ -1251,7 +1306,7 @@
   "comparison": {
     "baselineAt": "2026-10-19T23:48:21.426Z",
     "before": 3,
-    "additional": 68,
+    "additional": 69,
     "note": "基线后已记录的增量；不证明由 SEO 引起，也不证明主动发现。"
   },
   "firstSeenNote": "首次时间仅在保留期内、且原记录具备首次字段时提供；旧记录缺失不反推。"
