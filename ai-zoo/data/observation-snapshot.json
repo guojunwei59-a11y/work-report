@@ -1,7 +1,7 @@
 {
   "enabled": true,
-  "day": "2026-12-06",
-  "generatedAt": "2026-12-06T13:45:51.670Z",
+  "day": "2026-12-07",
+  "generatedAt": "2026-12-06T22:50:29.306Z",
   "enabledAt": "2026-10-19T19:21:53.062Z",
   "entry": "https://ai-zoo-observer.workers-bridge.workers.dev/",
   "retentionDays": 90,
@@ -14,7 +14,7 @@
       "kind": "search",
       "verification": "official-ip-and-ua",
       "requests": 1,
-      "lastSeen": "2026-12-06T05:13:15.662Z",
+      "lastSeen": "2026-12-06T21:13:38.399Z",
       "category": "B"
     }
   ],
@@ -22,8 +22,8 @@
     {
       "company": "openai",
       "kind": "search",
-      "requests": 72,
-      "lastSeen": "2026-12-06T05:13:15.662Z"
+      "requests": 73,
+      "lastSeen": "2026-12-06T21:13:38.399Z"
     },
     {
       "company": "openai",
@@ -45,6 +45,14 @@
     }
   ],
   "daily": [
+    {
+      "day": "2026-12-07",
+      "crawler": "OAI-SearchBot",
+      "kind": "search",
+      "verification": "official-ip-and-ua",
+      "requests": 1,
+      "category": "B"
+    },
     {
       "day": "2026-12-06",
       "crawler": "OAI-SearchBot",
@@ -504,9 +512,9 @@
       "kind": "search",
       "verification": "official-ip-and-ua",
       "path": "/robots.txt",
-      "requests": 72,
+      "requests": 73,
       "firstSeen": "2026-10-19T20:48:05.981Z",
-      "lastSeen": "2026-12-06T05:13:15.662Z",
+      "lastSeen": "2026-12-06T21:13:38.399Z",
       "category": "B"
     },
     {
@@ -1305,7 +1313,7 @@
   "comparison": {
     "baselineAt": "2026-10-19T23:48:21.426Z",
     "before": 3,
-    "additional": 71,
+    "additional": 72,
     "note": "基线后已记录的增量；不证明由 SEO 引起，也不证明主动发现。"
   },
   "firstSeenNote": "首次时间仅在保留期内、且原记录具备首次字段时提供；旧记录缺失不反推。"
