@@ -1,7 +1,7 @@
 {
   "enabled": true,
-  "day": "2026-12-08",
-  "generatedAt": "2026-12-08T05:14:45.955Z",
+  "day": "2026-12-09",
+  "generatedAt": "2026-12-08T21:59:09.416Z",
   "enabledAt": "2026-10-19T19:21:53.062Z",
   "entry": "https://ai-zoo-observer.workers-bridge.workers.dev/",
   "retentionDays": 90,
@@ -14,7 +14,7 @@
       "kind": "search",
       "verification": "official-ip-and-ua",
       "requests": 1,
-      "lastSeen": "2026-12-08T05:14:30.786Z",
+      "lastSeen": "2026-12-08T21:14:56.595Z",
       "category": "B"
     },
     {
@@ -22,8 +22,8 @@
       "company": "unknown",
       "kind": "unknown",
       "verification": "unverified",
-      "requests": 13,
-      "lastSeen": "2026-12-08T04:28:26.331Z",
+      "requests": 5,
+      "lastSeen": "2026-12-08T20:52:17.258Z",
       "category": "E"
     }
   ],
@@ -31,8 +31,8 @@
     {
       "company": "openai",
       "kind": "search",
-      "requests": 75,
-      "lastSeen": "2026-12-08T05:14:30.786Z"
+      "requests": 76,
+      "lastSeen": "2026-12-08T21:14:56.595Z"
     },
     {
       "company": "openai",
@@ -55,6 +55,22 @@
   ],
   "daily": [
     {
+      "day": "2026-12-09",
+      "crawler": "OAI-SearchBot",
+      "kind": "search",
+      "verification": "official-ip-and-ua",
+      "requests": 1,
+      "category": "B"
+    },
+    {
+      "day": "2026-12-09",
+      "crawler": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "requests": 5,
+      "category": "E"
+    },
+    {
       "day": "2026-12-08",
       "crawler": "OAI-SearchBot",
       "kind": "search",
@@ -67,7 +83,7 @@
       "crawler": "unknown",
       "kind": "unknown",
       "verification": "unverified",
-      "requests": 13,
+      "requests": 17,
       "category": "E"
     },
     {
@@ -553,9 +569,9 @@
       "kind": "search",
       "verification": "official-ip-and-ua",
       "path": "/robots.txt",
-      "requests": 75,
+      "requests": 76,
       "firstSeen": "2026-10-19T20:48:05.981Z",
-      "lastSeen": "2026-12-08T05:14:30.786Z",
+      "lastSeen": "2026-12-08T21:14:56.595Z",
       "category": "B"
     },
     {
@@ -1136,9 +1152,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-13/",
-      "requests": 4,
+      "requests": 6,
       "firstSeen": "2026-12-01T10:53:33.674Z",
-      "lastSeen": "2026-12-07T14:44:30.084Z",
+      "lastSeen": "2026-12-08T15:57:02.575Z",
       "category": "E"
     },
     {
@@ -1257,9 +1273,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-24/",
-      "requests": 3,
+      "requests": 4,
       "firstSeen": "2026-12-01T10:54:01.656Z",
-      "lastSeen": "2026-12-07T13:43:07.265Z",
+      "lastSeen": "2026-12-08T17:43:13.620Z",
       "category": "E"
     },
     {
@@ -1268,9 +1284,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-25/",
-      "requests": 3,
+      "requests": 4,
       "firstSeen": "2026-12-01T10:53:55.703Z",
-      "lastSeen": "2026-12-07T13:43:02.432Z",
+      "lastSeen": "2026-12-08T17:43:15.941Z",
       "category": "E"
     },
     {
@@ -1290,9 +1306,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-27/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-04T18:39:18.432Z",
-      "lastSeen": "2026-12-07T13:43:04.842Z",
+      "lastSeen": "2026-12-08T17:43:11.027Z",
       "category": "E"
     },
     {
@@ -1367,9 +1383,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-12-04/",
-      "requests": 7,
+      "requests": 11,
       "firstSeen": "2026-12-04T18:30:30.436Z",
-      "lastSeen": "2026-12-08T04:28:26.331Z",
+      "lastSeen": "2026-12-08T20:52:17.258Z",
       "category": "E"
     },
     {
@@ -1431,7 +1447,7 @@
   "comparison": {
     "baselineAt": "2026-10-19T23:48:21.426Z",
     "before": 3,
-    "additional": 74,
+    "additional": 75,
     "note": "基线后已记录的增量；不证明由 SEO 引起，也不证明主动发现。"
   },
   "firstSeenNote": "首次时间仅在保留期内、且原记录具备首次字段时提供；旧记录缺失不反推。"
