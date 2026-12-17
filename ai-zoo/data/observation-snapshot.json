@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "day": "2026-12-17",
-  "generatedAt": "2026-12-17T02:35:52.853Z",
+  "generatedAt": "2026-12-17T11:07:02.441Z",
   "enabledAt": "2026-10-19T19:21:53.062Z",
   "entry": "https://ai-zoo-observer.workers-bridge.workers.dev/",
   "retentionDays": 90,
@@ -16,6 +16,15 @@
       "requests": 1,
       "lastSeen": "2026-12-16T21:26:24.587Z",
       "category": "B"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "requests": 2,
+      "lastSeen": "2026-12-17T07:08:33.329Z",
+      "category": "E"
     }
   ],
   "totals": [
@@ -52,6 +61,14 @@
       "verification": "official-ip-and-ua",
       "requests": 1,
       "category": "B"
+    },
+    {
+      "day": "2026-12-17",
+      "crawler": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "requests": 2,
+      "category": "E"
     },
     {
       "day": "2026-12-16",
@@ -1197,9 +1214,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-06/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-04T18:35:11.958Z",
-      "lastSeen": "2026-12-04T18:35:11.958Z",
+      "lastSeen": "2026-12-17T07:08:33.329Z",
       "category": "E"
     },
     {
@@ -1494,9 +1511,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-12-04/",
-      "requests": 41,
+      "requests": 42,
       "firstSeen": "2026-12-04T18:30:30.436Z",
-      "lastSeen": "2026-12-16T15:09:45.952Z",
+      "lastSeen": "2026-12-17T05:45:40.061Z",
       "category": "E"
     },
     {
