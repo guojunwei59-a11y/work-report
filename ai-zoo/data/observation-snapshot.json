@@ -1,29 +1,47 @@
 {
   "enabled": true,
   "day": "2026-12-19",
-  "generatedAt": "2026-12-19T01:26:56.083Z",
+  "generatedAt": "2026-12-19T15:31:25.598Z",
   "enabledAt": "2026-10-19T19:21:53.062Z",
   "entry": "https://ai-zoo-observer.workers-bridge.workers.dev/",
   "retentionDays": 90,
   "verifiedTypes": 1,
-  "verifiedRequests": 1,
+  "verifiedRequests": 2,
   "crawlers": [
     {
       "crawler": "OAI-SearchBot",
       "company": "openai",
       "kind": "search",
       "verification": "official-ip-and-ua",
-      "requests": 1,
-      "lastSeen": "2026-12-18T22:01:36.339Z",
+      "requests": 2,
+      "lastSeen": "2026-12-19T14:02:05.529Z",
       "category": "B"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "requests": 12,
+      "lastSeen": "2026-12-19T12:18:00.422Z",
+      "category": "D"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "requests": 64,
+      "lastSeen": "2026-12-19T12:19:45.373Z",
+      "category": "E"
     }
   ],
   "totals": [
     {
       "company": "openai",
       "kind": "search",
-      "requests": 91,
-      "lastSeen": "2026-12-18T22:01:36.339Z"
+      "requests": 92,
+      "lastSeen": "2026-12-19T14:02:05.529Z"
     },
     {
       "company": "openai",
@@ -41,7 +59,7 @@
   "topPages": [
     {
       "path": "/robots.txt",
-      "requests": 1
+      "requests": 2
     }
   ],
   "daily": [
@@ -50,8 +68,24 @@
       "crawler": "OAI-SearchBot",
       "kind": "search",
       "verification": "official-ip-and-ua",
-      "requests": 1,
+      "requests": 2,
       "category": "B"
+    },
+    {
+      "day": "2026-12-19",
+      "crawler": "meta-externalagent",
+      "kind": "training",
+      "verification": "unverified",
+      "requests": 12,
+      "category": "D"
+    },
+    {
+      "day": "2026-12-19",
+      "crawler": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "requests": 64,
+      "category": "E"
     },
     {
       "day": "2026-12-18",
@@ -704,9 +738,9 @@
       "kind": "search",
       "verification": "official-ip-and-ua",
       "path": "/robots.txt",
-      "requests": 91,
+      "requests": 92,
       "firstSeen": "2026-10-19T20:48:05.981Z",
-      "lastSeen": "2026-12-18T22:01:36.339Z",
+      "lastSeen": "2026-12-19T14:02:05.529Z",
       "category": "B"
     },
     {
@@ -1018,14 +1052,146 @@
       "category": "D"
     },
     {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-12-08/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:17:55.106Z",
+      "lastSeen": "2026-12-19T12:17:55.106Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-12-09/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:17:52.705Z",
+      "lastSeen": "2026-12-19T12:17:52.705Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-12-10/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:17:44.104Z",
+      "lastSeen": "2026-12-19T12:17:44.104Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-12-11/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:17:38.700Z",
+      "lastSeen": "2026-12-19T12:17:38.700Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-12-12/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:17:33.073Z",
+      "lastSeen": "2026-12-19T12:17:33.073Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-12-13/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:17:27.573Z",
+      "lastSeen": "2026-12-19T12:17:27.573Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-12-14/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:17:25.182Z",
+      "lastSeen": "2026-12-19T12:17:25.182Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-12-15/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:17:19.721Z",
+      "lastSeen": "2026-12-19T12:17:19.721Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-12-16/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:17:14.184Z",
+      "lastSeen": "2026-12-19T12:17:14.184Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-12-17/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:17:08.454Z",
+      "lastSeen": "2026-12-19T12:17:08.454Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-12-18/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:17:02.787Z",
+      "lastSeen": "2026-12-19T12:17:02.787Z",
+      "category": "D"
+    },
+    {
+      "crawler": "meta-externalagent",
+      "company": "unknown",
+      "kind": "training",
+      "verification": "unverified",
+      "path": "/history/2026-12-19/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:18:00.422Z",
+      "lastSeen": "2026-12-19T12:18:00.422Z",
+      "category": "D"
+    },
+    {
       "crawler": "unknown",
       "company": "unknown",
       "kind": "unknown",
       "verification": "unverified",
       "path": "/",
-      "requests": 4,
+      "requests": 5,
       "firstSeen": "2026-12-01T10:52:16.091Z",
-      "lastSeen": "2026-12-08T00:33:21.652Z",
+      "lastSeen": "2026-12-19T12:12:42.371Z",
       "category": "E"
     },
     {
@@ -1034,9 +1200,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-01T10:53:07.695Z",
-      "lastSeen": "2026-12-04T17:56:24.820Z",
+      "lastSeen": "2026-12-19T12:15:06.534Z",
       "category": "E"
     },
     {
@@ -1045,9 +1211,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-10-20/",
-      "requests": 3,
+      "requests": 4,
       "firstSeen": "2026-12-01T10:53:57.665Z",
-      "lastSeen": "2026-12-10T01:47:44.374Z",
+      "lastSeen": "2026-12-19T12:17:12.784Z",
       "category": "E"
     },
     {
@@ -1056,9 +1222,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-10-21/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-04T19:46:16.181Z",
-      "lastSeen": "2026-12-04T19:46:16.181Z",
+      "lastSeen": "2026-12-19T12:16:39.070Z",
       "category": "E"
     },
     {
@@ -1067,9 +1233,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-10-22/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-04T18:33:27.443Z",
-      "lastSeen": "2026-12-04T18:33:27.443Z",
+      "lastSeen": "2026-12-19T12:16:42.368Z",
       "category": "E"
     },
     {
@@ -1078,9 +1244,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-10-23/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-01T10:53:43.715Z",
-      "lastSeen": "2026-12-04T18:11:07.184Z",
+      "lastSeen": "2026-12-19T12:18:46.933Z",
       "category": "E"
     },
     {
@@ -1089,9 +1255,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-10-24/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-04T19:30:12.979Z",
-      "lastSeen": "2026-12-04T19:30:12.979Z",
+      "lastSeen": "2026-12-19T12:19:12.074Z",
       "category": "E"
     },
     {
@@ -1100,9 +1266,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-10-25/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-04T18:20:15.840Z",
-      "lastSeen": "2026-12-04T18:20:15.840Z",
+      "lastSeen": "2026-12-19T12:17:58.249Z",
       "category": "E"
     },
     {
@@ -1111,9 +1277,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-10-26/",
-      "requests": 5,
+      "requests": 6,
       "firstSeen": "2026-12-04T18:33:51.613Z",
-      "lastSeen": "2026-12-14T23:35:13.812Z",
+      "lastSeen": "2026-12-19T12:16:19.989Z",
       "category": "E"
     },
     {
@@ -1122,9 +1288,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-10-27/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-01T10:53:31.655Z",
-      "lastSeen": "2026-12-04T18:51:19.202Z",
+      "lastSeen": "2026-12-19T12:19:18.972Z",
       "category": "E"
     },
     {
@@ -1133,9 +1299,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-10-28/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-04T18:47:13.805Z",
-      "lastSeen": "2026-12-04T18:47:13.805Z",
+      "lastSeen": "2026-12-19T12:18:09.249Z",
       "category": "E"
     },
     {
@@ -1144,9 +1310,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-10-29/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-01T10:53:51.701Z",
-      "lastSeen": "2026-12-04T18:28:07.901Z",
+      "lastSeen": "2026-12-19T12:17:49.636Z",
       "category": "E"
     },
     {
@@ -1155,9 +1321,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-10-30/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-04T18:52:45.821Z",
-      "lastSeen": "2026-12-04T18:52:45.821Z",
+      "lastSeen": "2026-12-19T12:18:08.517Z",
       "category": "E"
     },
     {
@@ -1166,9 +1332,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-10-31/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-04T18:45:49.853Z",
-      "lastSeen": "2026-12-04T18:45:49.853Z",
+      "lastSeen": "2026-12-19T12:17:40.159Z",
       "category": "E"
     },
     {
@@ -1177,9 +1343,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-01/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-04T18:49:00.704Z",
-      "lastSeen": "2026-12-04T18:49:00.704Z",
+      "lastSeen": "2026-12-19T12:17:30.478Z",
       "category": "E"
     },
     {
@@ -1188,9 +1354,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-02/",
-      "requests": 19,
+      "requests": 21,
       "firstSeen": "2026-12-04T19:16:03.153Z",
-      "lastSeen": "2026-12-15T00:17:04.053Z",
+      "lastSeen": "2026-12-19T12:16:12.246Z",
       "category": "E"
     },
     {
@@ -1199,9 +1365,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-04/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-04T19:03:15.425Z",
-      "lastSeen": "2026-12-04T19:03:15.425Z",
+      "lastSeen": "2026-12-19T12:16:02.835Z",
       "category": "E"
     },
     {
@@ -1210,9 +1376,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-05/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-04T18:34:21.820Z",
-      "lastSeen": "2026-12-04T18:34:21.820Z",
+      "lastSeen": "2026-12-19T12:15:49.279Z",
       "category": "E"
     },
     {
@@ -1221,9 +1387,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-06/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-04T18:35:11.958Z",
-      "lastSeen": "2026-12-17T07:08:33.329Z",
+      "lastSeen": "2026-12-19T12:18:59.720Z",
       "category": "E"
     },
     {
@@ -1232,9 +1398,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-07/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-01T10:53:53.757Z",
-      "lastSeen": "2026-12-04T18:09:55.169Z",
+      "lastSeen": "2026-12-19T12:17:55.530Z",
       "category": "E"
     },
     {
@@ -1243,9 +1409,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-08/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-04T19:30:21.621Z",
-      "lastSeen": "2026-12-04T19:30:21.621Z",
+      "lastSeen": "2026-12-19T12:18:17.504Z",
       "category": "E"
     },
     {
@@ -1254,9 +1420,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-09/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-01T10:53:49.804Z",
-      "lastSeen": "2026-12-04T18:20:06.103Z",
+      "lastSeen": "2026-12-19T12:17:49.096Z",
       "category": "E"
     },
     {
@@ -1265,9 +1431,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-11/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-04T19:15:05.590Z",
-      "lastSeen": "2026-12-04T19:15:05.590Z",
+      "lastSeen": "2026-12-19T12:19:06.086Z",
       "category": "E"
     },
     {
@@ -1276,9 +1442,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-12/",
-      "requests": 3,
+      "requests": 4,
       "firstSeen": "2026-12-04T17:57:55.295Z",
-      "lastSeen": "2026-12-07T17:43:21.431Z",
+      "lastSeen": "2026-12-19T12:16:45.270Z",
       "category": "E"
     },
     {
@@ -1287,9 +1453,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-13/",
-      "requests": 20,
+      "requests": 21,
       "firstSeen": "2026-12-01T10:53:33.674Z",
-      "lastSeen": "2026-12-14T16:38:59.048Z",
+      "lastSeen": "2026-12-19T12:17:11.609Z",
       "category": "E"
     },
     {
@@ -1298,9 +1464,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-14/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-04T18:22:14.225Z",
-      "lastSeen": "2026-12-04T18:22:14.225Z",
+      "lastSeen": "2026-12-19T12:19:38.342Z",
       "category": "E"
     },
     {
@@ -1309,9 +1475,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-15/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-01T10:53:41.688Z",
-      "lastSeen": "2026-12-04T18:08:07.044Z",
+      "lastSeen": "2026-12-19T12:17:16.693Z",
       "category": "E"
     },
     {
@@ -1320,9 +1486,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-16/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-04T19:11:12.583Z",
-      "lastSeen": "2026-12-09T06:41:37.633Z",
+      "lastSeen": "2026-12-19T12:17:06.000Z",
       "category": "E"
     },
     {
@@ -1331,9 +1497,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-17/",
-      "requests": 3,
+      "requests": 4,
       "firstSeen": "2026-12-01T10:53:59.658Z",
-      "lastSeen": "2026-12-15T20:17:13.419Z",
+      "lastSeen": "2026-12-19T12:18:05.887Z",
       "category": "E"
     },
     {
@@ -1342,9 +1508,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-18/",
-      "requests": 3,
+      "requests": 4,
       "firstSeen": "2026-12-01T10:53:45.623Z",
-      "lastSeen": "2026-12-11T03:36:04.104Z",
+      "lastSeen": "2026-12-19T12:16:12.727Z",
       "category": "E"
     },
     {
@@ -1353,9 +1519,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-19/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-01T10:53:37.695Z",
-      "lastSeen": "2026-12-04T18:20:20.327Z",
+      "lastSeen": "2026-12-19T12:16:32.058Z",
       "category": "E"
     },
     {
@@ -1364,9 +1530,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-20/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-01T10:53:35.755Z",
-      "lastSeen": "2026-12-04T19:19:58.749Z",
+      "lastSeen": "2026-12-19T12:16:47.397Z",
       "category": "E"
     },
     {
@@ -1375,9 +1541,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-21/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-04T18:06:46.213Z",
-      "lastSeen": "2026-12-04T18:06:46.213Z",
+      "lastSeen": "2026-12-19T12:16:24.814Z",
       "category": "E"
     },
     {
@@ -1386,9 +1552,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-22/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-04T18:15:33.992Z",
-      "lastSeen": "2026-12-04T18:15:33.992Z",
+      "lastSeen": "2026-12-19T12:19:10.407Z",
       "category": "E"
     },
     {
@@ -1397,9 +1563,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-23/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-01T10:53:39.789Z",
-      "lastSeen": "2026-12-04T19:19:16.575Z",
+      "lastSeen": "2026-12-19T12:15:45.831Z",
       "category": "E"
     },
     {
@@ -1408,9 +1574,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-24/",
-      "requests": 12,
+      "requests": 13,
       "firstSeen": "2026-12-01T10:54:01.656Z",
-      "lastSeen": "2026-12-12T09:10:20.934Z",
+      "lastSeen": "2026-12-19T12:19:03.684Z",
       "category": "E"
     },
     {
@@ -1419,9 +1585,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-25/",
-      "requests": 28,
+      "requests": 29,
       "firstSeen": "2026-12-01T10:53:55.703Z",
-      "lastSeen": "2026-12-16T02:48:27.084Z",
+      "lastSeen": "2026-12-19T12:18:25.851Z",
       "category": "E"
     },
     {
@@ -1430,9 +1596,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-26/",
-      "requests": 4,
+      "requests": 5,
       "firstSeen": "2026-12-04T18:18:57.925Z",
-      "lastSeen": "2026-12-12T17:45:44.985Z",
+      "lastSeen": "2026-12-19T12:18:56.984Z",
       "category": "E"
     },
     {
@@ -1441,9 +1607,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-27/",
-      "requests": 5,
+      "requests": 6,
       "firstSeen": "2026-12-04T18:39:18.432Z",
-      "lastSeen": "2026-12-11T03:37:51.722Z",
+      "lastSeen": "2026-12-19T12:17:06.122Z",
       "category": "E"
     },
     {
@@ -1452,9 +1618,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-28/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-04T18:14:52.359Z",
-      "lastSeen": "2026-12-09T13:25:05.165Z",
+      "lastSeen": "2026-12-19T12:18:53.056Z",
       "category": "E"
     },
     {
@@ -1463,9 +1629,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-29/",
-      "requests": 3,
+      "requests": 4,
       "firstSeen": "2026-12-01T10:53:11.797Z",
-      "lastSeen": "2026-12-04T21:34:47.601Z",
+      "lastSeen": "2026-12-19T12:18:42.964Z",
       "category": "E"
     },
     {
@@ -1474,9 +1640,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-30/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-01T10:53:13.712Z",
-      "lastSeen": "2026-12-04T18:52:21.653Z",
+      "lastSeen": "2026-12-19T12:18:53.990Z",
       "category": "E"
     },
     {
@@ -1485,9 +1651,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-12-01/",
-      "requests": 15,
+      "requests": 16,
       "firstSeen": "2026-12-01T10:53:15.688Z",
-      "lastSeen": "2026-12-15T23:15:55.433Z",
+      "lastSeen": "2026-12-19T12:16:56.781Z",
       "category": "E"
     },
     {
@@ -1496,9 +1662,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-12-02/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-04T17:43:39.317Z",
-      "lastSeen": "2026-12-04T17:43:39.317Z",
+      "lastSeen": "2026-12-19T12:19:02.091Z",
       "category": "E"
     },
     {
@@ -1507,9 +1673,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-12-03/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-04T18:31:44.198Z",
-      "lastSeen": "2026-12-04T18:31:44.198Z",
+      "lastSeen": "2026-12-19T12:18:37.653Z",
       "category": "E"
     },
     {
@@ -1518,9 +1684,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-12-04/",
-      "requests": 42,
+      "requests": 43,
       "firstSeen": "2026-12-04T18:30:30.436Z",
-      "lastSeen": "2026-12-17T05:45:40.061Z",
+      "lastSeen": "2026-12-19T12:16:25.496Z",
       "category": "E"
     },
     {
@@ -1529,9 +1695,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-12-05/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-08T00:33:02.670Z",
-      "lastSeen": "2026-12-08T00:37:45.378Z",
+      "lastSeen": "2026-12-19T12:18:20.120Z",
       "category": "E"
     },
     {
@@ -1540,9 +1706,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-12-06/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-08T00:33:07.248Z",
-      "lastSeen": "2026-12-08T00:37:53.245Z",
+      "lastSeen": "2026-12-19T12:18:38.079Z",
       "category": "E"
     },
     {
@@ -1551,9 +1717,141 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-12-07/",
-      "requests": 3,
+      "requests": 4,
       "firstSeen": "2026-12-08T00:33:15.736Z",
-      "lastSeen": "2026-12-08T00:39:40.410Z",
+      "lastSeen": "2026-12-19T12:18:35.279Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-12-08/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:18:18.426Z",
+      "lastSeen": "2026-12-19T12:18:18.426Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-12-09/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:16:17.254Z",
+      "lastSeen": "2026-12-19T12:16:17.254Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-12-10/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:16:26.911Z",
+      "lastSeen": "2026-12-19T12:16:26.911Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-12-11/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:19:14.991Z",
+      "lastSeen": "2026-12-19T12:19:14.991Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-12-12/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:17:17.007Z",
+      "lastSeen": "2026-12-19T12:17:17.007Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-12-13/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:16:35.373Z",
+      "lastSeen": "2026-12-19T12:16:35.373Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-12-14/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:19:45.373Z",
+      "lastSeen": "2026-12-19T12:19:45.373Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-12-15/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:18:12.238Z",
+      "lastSeen": "2026-12-19T12:18:12.238Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-12-16/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:15:34.060Z",
+      "lastSeen": "2026-12-19T12:15:34.060Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-12-17/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:14:44.833Z",
+      "lastSeen": "2026-12-19T12:14:44.833Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-12-18/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:15:22.762Z",
+      "lastSeen": "2026-12-19T12:15:22.762Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-12-19/",
+      "requests": 1,
+      "firstSeen": "2026-12-19T12:14:44.535Z",
+      "lastSeen": "2026-12-19T12:14:44.535Z",
       "category": "E"
     },
     {
@@ -1562,9 +1860,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/robots.txt",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-01T10:53:05.735Z",
-      "lastSeen": "2026-12-01T10:53:05.735Z",
+      "lastSeen": "2026-12-19T12:16:17.158Z",
       "category": "E"
     },
     {
@@ -1573,16 +1871,16 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/sitemap.xml",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-01T10:53:47.747Z",
-      "lastSeen": "2026-12-01T10:53:47.747Z",
+      "lastSeen": "2026-12-19T12:16:48.377Z",
       "category": "E"
     }
   ],
   "comparison": {
     "baselineAt": "2026-10-19T23:48:21.426Z",
     "before": 3,
-    "additional": 90,
+    "additional": 91,
     "note": "基线后已记录的增量；不证明由 SEO 引起，也不证明主动发现。"
   },
   "firstSeenNote": "首次时间仅在保留期内、且原记录具备首次字段时提供；旧记录缺失不反推。"
