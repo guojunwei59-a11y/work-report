@@ -1,41 +1,13 @@
 {
   "enabled": true,
-  "day": "2026-12-19",
-  "generatedAt": "2026-12-19T15:31:25.598Z",
+  "day": "2026-12-20",
+  "generatedAt": "2026-12-19T19:54:22.095Z",
   "enabledAt": "2026-10-19T19:21:53.062Z",
   "entry": "https://ai-zoo-observer.workers-bridge.workers.dev/",
   "retentionDays": 90,
-  "verifiedTypes": 1,
-  "verifiedRequests": 2,
-  "crawlers": [
-    {
-      "crawler": "OAI-SearchBot",
-      "company": "openai",
-      "kind": "search",
-      "verification": "official-ip-and-ua",
-      "requests": 2,
-      "lastSeen": "2026-12-19T14:02:05.529Z",
-      "category": "B"
-    },
-    {
-      "crawler": "meta-externalagent",
-      "company": "unknown",
-      "kind": "training",
-      "verification": "unverified",
-      "requests": 12,
-      "lastSeen": "2026-12-19T12:18:00.422Z",
-      "category": "D"
-    },
-    {
-      "crawler": "unknown",
-      "company": "unknown",
-      "kind": "unknown",
-      "verification": "unverified",
-      "requests": 64,
-      "lastSeen": "2026-12-19T12:19:45.373Z",
-      "category": "E"
-    }
-  ],
+  "verifiedTypes": 0,
+  "verifiedRequests": 0,
+  "crawlers": [],
   "totals": [
     {
       "company": "openai",
@@ -53,15 +25,10 @@
   "activeDays": [
     {
       "company": "openai",
-      "days": 7
+      "days": 6
     }
   ],
-  "topPages": [
-    {
-      "path": "/robots.txt",
-      "requests": 2
-    }
-  ],
+  "topPages": [],
   "daily": [
     {
       "day": "2026-12-19",
