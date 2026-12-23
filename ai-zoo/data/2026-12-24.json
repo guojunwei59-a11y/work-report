@@ -1,0 +1,791 @@
+{
+  "date": "2026-12-24",
+  "platforms": {
+    "baidu": {
+      "items": [
+        {
+          "keyword": "多地延长职工医保最低缴费年限",
+          "platform": "baidu",
+          "rank": 1,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%BB%B6%E9%95%BF%E8%81%8C%E5%B7%A5%E5%8C%BB%E4%BF%9D%E6%9C%80%E4%BD%8E%E7%BC%B4%E8%B4%B9%E5%B9%B4%E9%99%90"
+        },
+        {
+          "keyword": "国家级都市圈再+1",
+          "platform": "baidu",
+          "rank": 2,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E7%BA%A7%E9%83%BD%E5%B8%82%E5%9C%88%E5%86%8D%2B1"
+        },
+        {
+          "keyword": "高能同步辐射光源通过国家验收",
+          "platform": "baidu",
+          "rank": 3,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E9%AB%98%E8%83%BD%E5%90%8C%E6%AD%A5%E8%BE%90%E5%B0%84%E5%85%89%E6%BA%90%E9%80%9A%E8%BF%87%E5%9B%BD%E5%AE%B6%E9%AA%8C%E6%94%B6"
+        },
+        {
+          "keyword": "4架无人机抬棺上山 当地:不违反规定",
+          "platform": "baidu",
+          "rank": 4,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=4%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%8A%AC%E6%A3%BA%E4%B8%8A%E5%B1%B1+%E5%BD%93%E5%9C%B0%EF%BC%9A%E4%B8%8D%E8%BF%9D%E5%8F%8D%E8%A7%84%E5%AE%9A"
+        },
+        {
+          "keyword": "沈阳保洁大叔和高伟光合体拍广告",
+          "platform": "baidu",
+          "rank": 5,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%92%8C%E9%AB%98%E4%BC%9F%E5%85%89%E5%90%88%E4%BD%93%E6%8B%8D%E5%B9%BF%E5%91%8A"
+        },
+        {
+          "keyword": "山西运城一厂区发生爆炸",
+          "platform": "baidu",
+          "rank": 6,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8"
+        },
+        {
+          "keyword": "一天赚多少?脆皮捏捏老板笑而不语",
+          "platform": "baidu",
+          "rank": 7,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%80%E5%A4%A9%E8%B5%9A%E5%A4%9A%E5%B0%91%EF%BC%9F%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F%E8%80%81%E6%9D%BF%E7%AC%91%E8%80%8C%E4%B8%8D%E8%AF%AD"
+        },
+        {
+          "keyword": "中国明星侧颜火到海外",
+          "platform": "baidu",
+          "rank": 8,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%98%8E%E6%98%9F%E4%BE%A7%E9%A2%9C%E7%81%AB%E5%88%B0%E6%B5%B7%E5%A4%96"
+        },
+        {
+          "keyword": "男子想一夜暴富 偷4万元彩票刮到天亮",
+          "platform": "baidu",
+          "rank": 9,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E6%83%B3%E4%B8%80%E5%A4%9C%E6%9A%B4%E5%AF%8C+%E5%81%B74%E4%B8%87%E5%85%83%E5%BD%A9%E7%A5%A8%E5%88%AE%E5%88%B0%E5%A4%A9%E4%BA%AE"
+        },
+        {
+          "keyword": "哭哭马已被羊羊羊包围",
+          "platform": "baidu",
+          "rank": 10,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E5%93%AD%E5%93%AD%E9%A9%AC%E5%B7%B2%E8%A2%AB%E7%BE%8A%E7%BE%8A%E7%BE%8A%E5%8C%85%E5%9B%B4"
+        },
+        {
+          "keyword": "“三亚最低气温0°C”不实",
+          "platform": "baidu",
+          "rank": 11,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B8%89%E4%BA%9A%E6%9C%80%E4%BD%8E%E6%B0%94%E6%B8%A90%E2%84%83%E2%80%9D%E4%B8%8D%E5%AE%9E"
+        },
+        {
+          "keyword": "珍爱网被罚109.5万元",
+          "platform": "baidu",
+          "rank": 12,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E7%8F%8D%E7%88%B1%E7%BD%91%E8%A2%AB%E7%BD%9A109.5%E4%B8%87%E5%85%83"
+        },
+        {
+          "keyword": "吴佳妮回应与马景涛离婚原因",
+          "platform": "baidu",
+          "rank": 13,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E5%90%B4%E4%BD%B3%E5%A6%AE%E5%9B%9E%E5%BA%94%E4%B8%8E%E9%A9%AC%E6%99%AF%E6%B6%9B%E7%A6%BB%E5%A9%9A%E5%8E%9F%E5%9B%A0"
+        },
+        {
+          "keyword": "北京音乐博主把中美网友都唱懵了",
+          "platform": "baidu",
+          "rank": 14,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E5%8C%97%E4%BA%AC%E9%9F%B3%E4%B9%90%E5%8D%9A%E4%B8%BB%E6%8A%8A%E4%B8%AD%E7%BE%8E%E7%BD%91%E5%8F%8B%E9%83%BD%E5%94%B1%E6%87%B5%E4%BA%86"
+        },
+        {
+          "keyword": "9岁男孩得知邻居爷爷去世:惊讶后哭了",
+          "platform": "baidu",
+          "rank": 15,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=9%E5%B2%81%E7%94%B7%E5%AD%A9%E5%BE%97%E7%9F%A5%E9%82%BB%E5%B1%85%E7%88%B7%E7%88%B7%E5%8E%BB%E4%B8%96%EF%BC%9A%E6%83%8A%E8%AE%B6%E5%90%8E%E5%93%AD%E4%BA%86"
+        },
+        {
+          "keyword": "被传最重恐判死刑 王大陆发文澄清",
+          "platform": "baidu",
+          "rank": 16,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E8%A2%AB%E4%BC%A0%E6%9C%80%E9%87%8D%E6%81%90%E5%88%A4%E6%AD%BB%E5%88%91+%E7%8E%8B%E5%A4%A7%E9%99%86%E5%8F%91%E6%96%87%E6%BE%84%E6%B8%85"
+        },
+        {
+          "keyword": "今年“野生”走红的人",
+          "platform": "baidu",
+          "rank": 17,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%B9%B4%E2%80%9C%E9%87%8E%E7%94%9F%E2%80%9D%E8%B5%B0%E7%BA%A2%E7%9A%84%E4%BA%BA"
+        },
+        {
+          "keyword": "数字人民币迈入2.0时代",
+          "platform": "baidu",
+          "rank": 18,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E6%95%B0%E5%AD%97%E4%BA%BA%E6%B0%91%E5%B8%81%E8%BF%88%E5%85%A52.0%E6%97%B6%E4%BB%A3"
+        },
+        {
+          "keyword": "居民类养老金中位数125元",
+          "platform": "baidu",
+          "rank": 19,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E5%B1%85%E6%B0%91%E7%B1%BB%E5%85%BB%E8%80%81%E9%87%91%E4%B8%AD%E4%BD%8D%E6%95%B0125%E5%85%83"
+        },
+        {
+          "keyword": "网友偶遇一只“直角”牦牛",
+          "platform": "baidu",
+          "rank": 20,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E7%BD%91%E5%8F%8B%E5%81%B6%E9%81%87%E4%B8%80%E5%8F%AA%E2%80%9C%E7%9B%B4%E8%A7%92%E2%80%9D%E7%89%A6%E7%89%9B"
+        },
+        {
+          "keyword": "AI短剧会过时吗",
+          "platform": "baidu",
+          "rank": 21,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=AI%E7%9F%AD%E5%89%A7%E4%BC%9A%E8%BF%87%E6%97%B6%E5%90%97"
+        },
+        {
+          "keyword": "刘德华演唱会唱嗨了忘记走位",
+          "platform": "baidu",
+          "rank": 22,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A%E5%94%B1%E5%97%A8%E4%BA%86%E5%BF%98%E8%AE%B0%E8%B5%B0%E4%BD%8D"
+        },
+        {
+          "keyword": "1950年的长津湖为什么那么冷",
+          "platform": "baidu",
+          "rank": 23,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=1950%E5%B9%B4%E7%9A%84%E9%95%BF%E6%B4%A5%E6%B9%96%E4%B8%BA%E4%BB%80%E4%B9%88%E9%82%A3%E4%B9%88%E5%86%B7"
+        },
+        {
+          "keyword": "梵净山现“逆温层”奇观",
+          "platform": "baidu",
+          "rank": 24,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E6%A2%B5%E5%87%80%E5%B1%B1%E7%8E%B0%E2%80%9C%E9%80%86%E6%B8%A9%E5%B1%82%E2%80%9D%E5%A5%87%E8%A7%82"
+        },
+        {
+          "keyword": "深交所:全力维护市场平稳运行",
+          "platform": "baidu",
+          "rank": 25,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E6%B7%B1%E4%BA%A4%E6%89%80%EF%BC%9A%E5%85%A8%E5%8A%9B%E7%BB%B4%E6%8A%A4%E5%B8%82%E5%9C%BA%E5%B9%B3%E7%A8%B3%E8%BF%90%E8%A1%8C"
+        },
+        {
+          "keyword": "非必要不建议种睫毛",
+          "platform": "baidu",
+          "rank": 26,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E9%9D%9E%E5%BF%85%E8%A6%81%E4%B8%8D%E5%BB%BA%E8%AE%AE%E7%A7%8D%E7%9D%AB%E6%AF%9B"
+        },
+        {
+          "keyword": "DeepSeek开始收费 普通用户要花多少",
+          "platform": "baidu",
+          "rank": 27,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=DeepSeek%E5%BC%80%E5%A7%8B%E6%94%B6%E8%B4%B9+%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E8%A6%81%E8%8A%B1%E5%A4%9A%E5%B0%91"
+        },
+        {
+          "keyword": "大胃王们凉了吗",
+          "platform": "baidu",
+          "rank": 28,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E8%83%83%E7%8E%8B%E4%BB%AC%E5%87%89%E4%BA%86%E5%90%97"
+        },
+        {
+          "keyword": "外籍航天员从空间站带回甘薯叶薄荷叶",
+          "platform": "baidu",
+          "rank": 29,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%96%E7%B1%8D%E8%88%AA%E5%A4%A9%E5%91%98%E4%BB%8E%E7%A9%BA%E9%97%B4%E7%AB%99%E5%B8%A6%E5%9B%9E%E7%94%98%E8%96%AF%E5%8F%B6%E8%96%84%E8%8D%B7%E5%8F%B6"
+        },
+        {
+          "keyword": "李斌谈折叠方向盘:折叠起来干嘛",
+          "platform": "baidu",
+          "rank": 30,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E6%96%8C%E8%B0%88%E6%8A%98%E5%8F%A0%E6%96%B9%E5%90%91%E7%9B%98%EF%BC%9A%E6%8A%98%E5%8F%A0%E8%B5%B7%E6%9D%A5%E5%B9%B2%E5%98%9B"
+        }
+      ]
+    },
+    "bilibili": {
+      "items": [
+        {
+          "keyword": "寒潮又来了",
+          "platform": "bilibili",
+          "rank": 1,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E5%AF%92%E6%BD%AE%E5%8F%88%E6%9D%A5%E4%BA%86"
+        },
+        {
+          "keyword": "贾冰冷面本面教程来了",
+          "platform": "bilibili",
+          "rank": 2,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E8%B4%BE%E5%86%B0%E5%86%B7%E9%9D%A2%E6%9C%AC%E9%9D%A2%E6%95%99%E7%A8%8B%E6%9D%A5%E4%BA%86"
+        },
+        {
+          "keyword": "Knight荣获2026年度MVP",
+          "platform": "bilibili",
+          "rank": 3,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=Knight%E8%8D%A3%E8%8E%B72026%E5%B9%B4%E5%BA%A6MVP"
+        },
+        {
+          "keyword": "DDR5现货价格持续下跌",
+          "platform": "bilibili",
+          "rank": 4,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=DDR5%E7%8E%B0%E8%B4%A7%E4%BB%B7%E6%A0%BC%E6%8C%81%E7%BB%AD%E4%B8%8B%E8%B7%8C"
+        },
+        {
+          "keyword": "2027LPL联赛杯赛区分组抽签",
+          "platform": "bilibili",
+          "rank": 5,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=2027LPL%E8%81%94%E8%B5%9B%E6%9D%AF%E8%B5%9B%E5%8C%BA%E5%88%86%E7%BB%84%E6%8A%BD%E7%AD%BE"
+        },
+        {
+          "keyword": "吴一把是什么梗",
+          "platform": "bilibili",
+          "rank": 6,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E5%90%B4%E4%B8%80%E6%8A%8A%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97"
+        },
+        {
+          "keyword": "毁灭大专是什么梗",
+          "platform": "bilibili",
+          "rank": 7,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E6%AF%81%E7%81%AD%E5%A4%A7%E4%B8%93%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97"
+        },
+        {
+          "keyword": "Kimi回应额度争议",
+          "platform": "bilibili",
+          "rank": 8,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=Kimi%E5%9B%9E%E5%BA%94%E9%A2%9D%E5%BA%A6%E4%BA%89%E8%AE%AE"
+        },
+        {
+          "keyword": "三王代言人刘浩存官宣视频",
+          "platform": "bilibili",
+          "rank": 9,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%89%E7%8E%8B%E4%BB%A3%E8%A8%80%E4%BA%BA%E5%88%98%E6%B5%A9%E5%AD%98%E5%AE%98%E5%AE%A3%E8%A7%86%E9%A2%91"
+        },
+        {
+          "keyword": "BLG全员当选年度最佳阵容",
+          "platform": "bilibili",
+          "rank": 10,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=BLG%E5%85%A8%E5%91%98%E5%BD%93%E9%80%89%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E9%98%B5%E5%AE%B9"
+        },
+        {
+          "keyword": "DeepSeek将向普通用户收费",
+          "platform": "bilibili",
+          "rank": 11,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9"
+        },
+        {
+          "keyword": "揭秘星舰如何实现双级回收",
+          "platform": "bilibili",
+          "rank": 12,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E6%8F%AD%E7%A7%98%E6%98%9F%E8%88%B0%E5%A6%82%E4%BD%95%E5%AE%9E%E7%8E%B0%E5%8F%8C%E7%BA%A7%E5%9B%9E%E6%94%B6"
+        },
+        {
+          "keyword": "想杀我雷神没那么简单",
+          "platform": "bilibili",
+          "rank": 13,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E6%83%B3%E6%9D%80%E6%88%91%E9%9B%B7%E7%A5%9E%E6%B2%A1%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95"
+        },
+        {
+          "keyword": "用AI制作鬼灭三柱大战上弦之一",
+          "platform": "bilibili",
+          "rank": 14,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C%E9%AC%BC%E7%81%AD%E4%B8%89%E6%9F%B1%E5%A4%A7%E6%88%98%E4%B8%8A%E5%BC%A6%E4%B9%8B%E4%B8%80"
+        },
+        {
+          "keyword": "三体短篇集火鸡反杀人类",
+          "platform": "bilibili",
+          "rank": 15,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%89%E4%BD%93%E7%9F%AD%E7%AF%87%E9%9B%86%E7%81%AB%E9%B8%A1%E5%8F%8D%E6%9D%80%E4%BA%BA%E7%B1%BB"
+        },
+        {
+          "keyword": "复联5正反派居然联手了",
+          "platform": "bilibili",
+          "rank": 16,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E6%AD%A3%E5%8F%8D%E6%B4%BE%E5%B1%85%E7%84%B6%E8%81%94%E6%89%8B%E4%BA%86"
+        },
+        {
+          "keyword": "三体短篇集开播",
+          "platform": "bilibili",
+          "rank": 17,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%89%E4%BD%93%E7%9F%AD%E7%AF%87%E9%9B%86"
+        },
+        {
+          "keyword": "大学生在期末周拍恋综",
+          "platform": "bilibili",
+          "rank": 18,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%9C%A8%E6%9C%9F%E6%9C%AB%E5%91%A8%E6%8B%8D%E6%81%8B%E7%BB%BC"
+        },
+        {
+          "keyword": "鸣潮4.0讲述了什么故事",
+          "platform": "bilibili",
+          "rank": 19,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E9%B8%A3%E6%BD%AE4.0%E8%AE%B2%E8%BF%B0%E4%BA%86%E4%BB%80%E4%B9%88%E6%95%85%E4%BA%8B"
+        },
+        {
+          "keyword": "洛克S6实机爆料",
+          "platform": "bilibili",
+          "rank": 20,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E6%B4%9B%E5%85%8BS6%E5%AE%9E%E6%9C%BA%E7%88%86%E6%96%99"
+        },
+        {
+          "keyword": "火影玩家雷霆语言系统",
+          "platform": "bilibili",
+          "rank": 21,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E7%81%AB%E5%BD%B1%E7%8E%A9%E5%AE%B6%E9%9B%B7%E9%9C%86%E8%AF%AD%E8%A8%80%E7%B3%BB%E7%BB%9F"
+        },
+        {
+          "keyword": "65位画师给阿米娅生日绘画接龙",
+          "platform": "bilibili",
+          "rank": 22,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=65%E4%BD%8D%E7%94%BB%E5%B8%88%E7%BB%99%E9%98%BF%E7%B1%B3%E5%A8%85%E7%94%9F%E6%97%A5%E7%BB%98%E7%94%BB%E6%8E%A5%E9%BE%99"
+        },
+        {
+          "keyword": "羊村第六季先导片来了",
+          "platform": "bilibili",
+          "rank": 23,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E7%BE%8A%E6%9D%91%E7%AC%AC%E5%85%AD%E5%AD%A3%E5%85%88%E5%AF%BC%E7%89%87%E6%9D%A5%E4%BA%86"
+        },
+        {
+          "keyword": "LPL转会期谁赚谁亏",
+          "platform": "bilibili",
+          "rank": 24,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=LPL%E8%BD%AC%E4%BC%9A%E6%9C%9F%E8%B0%81%E8%B5%9A%E8%B0%81%E4%BA%8F"
+        },
+        {
+          "keyword": "星铁耀嘉音角色攻略",
+          "platform": "bilibili",
+          "rank": 25,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E6%98%9F%E9%93%81%E8%80%80%E5%98%89%E9%9F%B3%E8%A7%92%E8%89%B2%E6%94%BB%E7%95%A5"
+        },
+        {
+          "keyword": "丝之歌DLC钢铁猎杀者预告",
+          "platform": "bilibili",
+          "rank": 26,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%9D%E4%B9%8B%E6%AD%8CDLC%E9%92%A2%E9%93%81%E7%8C%8E%E6%9D%80%E8%80%85%E9%A2%84%E5%91%8A"
+        },
+        {
+          "keyword": "刚加入复联就发现3个问题了",
+          "platform": "bilibili",
+          "rank": 27,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E5%88%9A%E5%8A%A0%E5%85%A5%E5%A4%8D%E8%81%94%E5%B0%B1%E5%8F%91%E7%8E%B03%E4%B8%AA%E9%97%AE%E9%A2%98%E4%BA%86"
+        },
+        {
+          "keyword": "B站2026年度弹幕公布",
+          "platform": "bilibili",
+          "rank": 28,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=B%E7%AB%992026%E5%B9%B4%E5%BA%A6%E5%BC%B9%E5%B9%95%E5%85%AC%E5%B8%83"
+        },
+        {
+          "keyword": "恋与深空大婚卡PV",
+          "platform": "bilibili",
+          "rank": 29,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E6%81%8B%E4%B8%8E%E6%B7%B1%E7%A9%BA%E5%A4%A7%E5%A9%9A%E5%8D%A1PV"
+        },
+        {
+          "keyword": "耐克解约杜兰特背后的品牌逻辑",
+          "platform": "bilibili",
+          "rank": 30,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://search.bilibili.com/all?keyword=%E8%80%90%E5%85%8B%E8%A7%A3%E7%BA%A6%E6%9D%9C%E5%85%B0%E7%89%B9%E8%83%8C%E5%90%8E%E7%9A%84%E5%93%81%E7%89%8C%E9%80%BB%E8%BE%91"
+        }
+      ]
+    },
+    "zhihu": {
+      "items": [
+        {
+          "keyword": "山西运城新绛县一厂区发生爆炸,周围多个建筑窗户被震碎,目前情况怎么样?爆炸原因可能是什么?",
+          "platform": "zhihu",
+          "rank": 1,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.zhihu.com/question/2119213703216227419"
+        },
+        {
+          "keyword": "马拉多纳死亡案 6 名医护被判过失杀人罪获刑 3 至 10 年,该判罚核心依据是什么?",
+          "platform": "zhihu",
+          "rank": 2,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.zhihu.com/question/2118878249480632084"
+        },
+        {
+          "keyword": "31 岁女子做游戏陪玩被父亲送戒瘾机构,机构及父母或担何责?为何子女已成年,有些父母仍要干涉其人生?",
+          "platform": "zhihu",
+          "rank": 3,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.zhihu.com/question/2119111765422367334"
+        },
+        {
+          "keyword": "女子存 12 万,柜员两次清点少 1700 元,后在点钞机背后找回,银行称是震动滑落,真有这么巧吗?",
+          "platform": "zhihu",
+          "rank": 4,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.zhihu.com/question/2118728539071570388"
+        },
+        {
+          "keyword": "郑州 9 岁和 16 岁孩子相继确诊肾衰竭,家长该如何引导孩子养成健康习惯?",
+          "platform": "zhihu",
+          "rank": 5,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.zhihu.com/question/2111396490602201748"
+        },
+        {
+          "keyword": "上海出租车新规实施后,有司机称努努力日赚上千元,生意好到赶上十年前,新规对上海出租车行业有何影响?",
+          "platform": "zhihu",
+          "rank": 6,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.zhihu.com/question/2118721138108916437"
+        },
+        {
+          "keyword": "武汉多所学校用 AI 改作业,十几分钟就能改完全班,准确率高达 90%,这种模式靠谱吗?能给老师减负吗?",
+          "platform": "zhihu",
+          "rank": 7,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.zhihu.com/question/2119033158502986916"
+        },
+        {
+          "keyword": "成都市民捞鱼发现古钱币,官方呼吁捡拾市民主动上交,逾期将依法追究责任,对此,你怎么看?",
+          "platform": "zhihu",
+          "rank": 8,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.zhihu.com/question/2118671348075713768"
+        },
+        {
+          "keyword": "身体不舒服了,使劲饿一下,就感觉到会好多,饥饿对健康有好处吗?",
+          "platform": "zhihu",
+          "rank": 9,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.zhihu.com/question/2113395296172519713"
+        },
+        {
+          "keyword": "如何评价 2027 广州零模语文作文题目:「马车制造专业」毕业那天,汽车已经发明出来了?",
+          "platform": "zhihu",
+          "rank": 10,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.zhihu.com/question/2118336418917438345"
+        },
+        {
+          "keyword": "中国半导体行业呼吁业界放弃幻想、团结协同发展,当前我国半导体行业发展现状具体如何?",
+          "platform": "zhihu",
+          "rank": 11,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.zhihu.com/question/2119010909972719116"
+        },
+        {
+          "keyword": "明年或有超 5000 万部全新手机用上二手存储芯片,如何看待新机未拆封,内存芯片却可能已在旧手机上使用过?",
+          "platform": "zhihu",
+          "rank": 12,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.zhihu.com/question/2117207175315579434"
+        },
+        {
+          "keyword": "河南景区、加油站等纷纷尝试「胖东来化」,这股风潮为何集中出现在河南?是行业竞争倒逼出的经营转型吗?",
+          "platform": "zhihu",
+          "rank": 13,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.zhihu.com/question/2118972799956152757"
+        },
+        {
+          "keyword": "尊界调查结果发布,对中国汽车行业造成了多大损失?",
+          "platform": "zhihu",
+          "rank": 14,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.zhihu.com/question/2118284852596417809"
+        },
+        {
+          "keyword": "如何评价美国国会通过《2026 年出口管制现代化法案》,会带来什么影响?",
+          "platform": "zhihu",
+          "rank": 15,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.zhihu.com/question/2118742464123107147"
+        },
+        {
+          "keyword": "伊朗现在是什么情况,它要和美国耗到什么时候,是想放弃自己所有的盟友吗?",
+          "platform": "zhihu",
+          "rank": 16,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.zhihu.com/question/2117770325261919954"
+        },
+        {
+          "keyword": "八部门发文鼓励民营企业参与国家重大项目建设,释放了哪些信号?将带来哪些新机会?",
+          "platform": "zhihu",
+          "rank": 17,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.zhihu.com/question/2118760250358621812"
+        },
+        {
+          "keyword": "如何评价《鸣潮》4.0 版本及最新剧情?",
+          "platform": "zhihu",
+          "rank": 18,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.zhihu.com/question/2118667092769649325"
+        },
+        {
+          "keyword": "如何看待长城汽车魏建军称国产车企在海外打价格战,有的成了「孤儿车」,而欧、日车企坐等国产车把品牌做烂?",
+          "platform": "zhihu",
+          "rank": 19,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.zhihu.com/question/2117536458546340841"
+        },
+        {
+          "keyword": "一乘客乘坐绿皮火车时,发现车厢连接处有人吸烟,上前劝阻被列车长驳回「连接处允许吸烟」,大家有什么看法?",
+          "platform": "zhihu",
+          "rank": 20,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.zhihu.com/question/2118015290172891290"
+        }
+      ]
+    },
+    "douyin": {
+      "items": [
+        {
+          "keyword": "巴西就迫害9名中国公民正式道歉",
+          "platform": "douyin",
+          "rank": 1,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2828099"
+        },
+        {
+          "keyword": "山西新绛爆炸至少造成2人死亡",
+          "platform": "douyin",
+          "rank": 2,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2830243"
+        },
+        {
+          "keyword": "人工智能从会答题走向能办事",
+          "platform": "douyin",
+          "rank": 3,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2829991"
+        },
+        {
+          "keyword": "长春莲花山滑雪场游客伤情稳定",
+          "platform": "douyin",
+          "rank": 4,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2828041"
+        },
+        {
+          "keyword": "LPL联盟之夜",
+          "platform": "douyin",
+          "rank": 5,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2829566"
+        },
+        {
+          "keyword": "武切维奇被捕如何影响局势",
+          "platform": "douyin",
+          "rank": 6,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2828684"
+        },
+        {
+          "keyword": "沙超杯决赛吉达国民vs利雅得胜利",
+          "platform": "douyin",
+          "rank": 7,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2829306"
+        },
+        {
+          "keyword": "冬天的牛羊肉火锅馋很久了",
+          "platform": "douyin",
+          "rank": 8,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2828694"
+        },
+        {
+          "keyword": "俄军72小时攻克奥列霍沃",
+          "platform": "douyin",
+          "rank": 9,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2828293"
+        },
+        {
+          "keyword": "起底被罚5亿的在华日企",
+          "platform": "douyin",
+          "rank": 10,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2830084"
+        },
+        {
+          "keyword": "重庆原市长胡衡华被双开",
+          "platform": "douyin",
+          "rank": 11,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2829681"
+        },
+        {
+          "keyword": "吕德华帮天蚕土豆王者上分",
+          "platform": "douyin",
+          "rank": 12,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2829950"
+        },
+        {
+          "keyword": "2026最会用AI的普通人出现了",
+          "platform": "douyin",
+          "rank": 13,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2828433"
+        },
+        {
+          "keyword": "山西运城一厂区发生爆炸",
+          "platform": "douyin",
+          "rank": 14,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2830213"
+        },
+        {
+          "keyword": "雪中动画老黄辞别徐凤年",
+          "platform": "douyin",
+          "rank": 15,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2830075"
+        },
+        {
+          "keyword": "抖王杯四强诞生",
+          "platform": "douyin",
+          "rank": 16,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2828538"
+        },
+        {
+          "keyword": "美国著名演员伊斯特伍德去世",
+          "platform": "douyin",
+          "rank": 17,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2828244"
+        },
+        {
+          "keyword": "喜羊羊与灰太狼的年终回信",
+          "platform": "douyin",
+          "rank": 18,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2827183"
+        },
+        {
+          "keyword": "一条小团团版葬爱家族",
+          "platform": "douyin",
+          "rank": 19,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2826943"
+        },
+        {
+          "keyword": "定格一张2026绝版照片",
+          "platform": "douyin",
+          "rank": 20,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2828657"
+        },
+        {
+          "keyword": "Coke杯参赛选手公布",
+          "platform": "douyin",
+          "rank": 21,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2828507"
+        },
+        {
+          "keyword": "谁家的小狗在拦路",
+          "platform": "douyin",
+          "rank": 22,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2829172"
+        },
+        {
+          "keyword": "美顺与长生过日子烟火气",
+          "platform": "douyin",
+          "rank": 23,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2829007"
+        },
+        {
+          "keyword": "全网进入自制喜羊羊版羊年贺喜",
+          "platform": "douyin",
+          "rank": 24,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2828857"
+        },
+        {
+          "keyword": "挑战吃饭时拜堂不被发现",
+          "platform": "douyin",
+          "rank": 25,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2828620"
+        },
+        {
+          "keyword": "窗外摇曳着紫色的风铃",
+          "platform": "douyin",
+          "rank": 26,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2829694"
+        },
+        {
+          "keyword": "这个生肖让大人集体想起童年",
+          "platform": "douyin",
+          "rank": 27,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2828829"
+        },
+        {
+          "keyword": "李乃文吐槽演员不对词不走戏",
+          "platform": "douyin",
+          "rank": 28,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2827855"
+        },
+        {
+          "keyword": "这古早游戏立绘太对味了",
+          "platform": "douyin",
+          "rank": 29,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2828564"
+        },
+        {
+          "keyword": "回到18岁的birthday",
+          "platform": "douyin",
+          "rank": 30,
+          "collectedAt": "2026-12-23T21:24:50.990Z",
+          "url": "https://www.douyin.com/hot/2828986"
+        }
+      ]
+    }
+  }
+}
