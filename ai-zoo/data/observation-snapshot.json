@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "day": "2026-12-23",
-  "generatedAt": "2026-12-23T02:39:19.369Z",
+  "generatedAt": "2026-12-23T11:40:52.107Z",
   "enabledAt": "2026-10-19T19:21:53.062Z",
   "entry": "https://ai-zoo-observer.workers-bridge.workers.dev/",
   "retentionDays": 90,
@@ -22,8 +22,8 @@
       "company": "unknown",
       "kind": "unknown",
       "verification": "unverified",
-      "requests": 1,
-      "lastSeen": "2026-12-22T19:12:22.253Z",
+      "requests": 6,
+      "lastSeen": "2026-12-23T09:19:20.193Z",
       "category": "E"
     }
   ],
@@ -67,7 +67,7 @@
       "crawler": "unknown",
       "kind": "unknown",
       "verification": "unverified",
-      "requests": 1,
+      "requests": 6,
       "category": "E"
     },
     {
@@ -1384,9 +1384,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-10-28/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-04T18:47:13.805Z",
-      "lastSeen": "2026-12-19T12:18:09.249Z",
+      "lastSeen": "2026-12-23T08:07:08.806Z",
       "category": "E"
     },
     {
@@ -1659,9 +1659,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-24/",
-      "requests": 13,
+      "requests": 14,
       "firstSeen": "2026-12-01T10:54:01.656Z",
-      "lastSeen": "2026-12-19T12:19:03.684Z",
+      "lastSeen": "2026-12-23T03:41:14.349Z",
       "category": "E"
     },
     {
@@ -1692,9 +1692,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-27/",
-      "requests": 6,
+      "requests": 7,
       "firstSeen": "2026-12-04T18:39:18.432Z",
-      "lastSeen": "2026-12-19T12:17:06.122Z",
+      "lastSeen": "2026-12-23T08:18:48.118Z",
       "category": "E"
     },
     {
@@ -1901,9 +1901,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-12-16/",
-      "requests": 4,
+      "requests": 5,
       "firstSeen": "2026-12-19T12:15:34.060Z",
-      "lastSeen": "2026-12-22T19:12:22.253Z",
+      "lastSeen": "2026-12-23T04:50:35.890Z",
       "category": "E"
     },
     {
@@ -1923,9 +1923,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-12-18/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-19T12:15:22.762Z",
-      "lastSeen": "2026-12-21T09:53:49.728Z",
+      "lastSeen": "2026-12-23T09:19:20.193Z",
       "category": "E"
     },
     {
