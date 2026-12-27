@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "day": "2026-12-27",
-  "generatedAt": "2026-12-27T01:43:42.700Z",
+  "generatedAt": "2026-12-27T11:18:23.723Z",
   "enabledAt": "2026-10-19T19:21:53.062Z",
   "entry": "https://ai-zoo-observer.workers-bridge.workers.dev/",
   "retentionDays": 90,
@@ -31,8 +31,8 @@
       "company": "unknown",
       "kind": "unknown",
       "verification": "unverified",
-      "requests": 3,
-      "lastSeen": "2026-12-26T18:07:27.741Z",
+      "requests": 7,
+      "lastSeen": "2026-12-27T09:18:34.422Z",
       "category": "E"
     }
   ],
@@ -84,7 +84,7 @@
       "crawler": "unknown",
       "kind": "unknown",
       "verification": "unverified",
-      "requests": 3,
+      "requests": 7,
       "category": "E"
     },
     {
@@ -1679,9 +1679,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-11-12/",
-      "requests": 5,
+      "requests": 6,
       "firstSeen": "2026-12-04T17:57:55.295Z",
-      "lastSeen": "2026-12-24T16:58:51.100Z",
+      "lastSeen": "2026-12-27T08:45:51.235Z",
       "category": "E"
     },
     {
@@ -2097,9 +2097,20 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-12-21/",
-      "requests": 2,
+      "requests": 3,
       "firstSeen": "2026-12-24T01:22:18.786Z",
-      "lastSeen": "2026-12-25T03:48:57.224Z",
+      "lastSeen": "2026-12-27T09:18:34.422Z",
+      "category": "E"
+    },
+    {
+      "crawler": "unknown",
+      "company": "unknown",
+      "kind": "unknown",
+      "verification": "unverified",
+      "path": "/history/2026-12-22/",
+      "requests": 1,
+      "firstSeen": "2026-12-27T09:18:31.825Z",
+      "lastSeen": "2026-12-27T09:18:31.825Z",
       "category": "E"
     },
     {
@@ -2130,9 +2141,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-12-25/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-26T17:51:59.907Z",
-      "lastSeen": "2026-12-26T17:51:59.907Z",
+      "lastSeen": "2026-12-27T06:28:58.367Z",
       "category": "E"
     },
     {
