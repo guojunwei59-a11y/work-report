@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "day": "2027-01-01",
-  "generatedAt": "2026-12-31T21:59:31.073Z",
+  "generatedAt": "2027-01-01T02:56:49.124Z",
   "enabledAt": "2026-10-19T19:21:53.062Z",
   "entry": "https://ai-zoo-observer.workers-bridge.workers.dev/",
   "retentionDays": 90,
@@ -22,8 +22,8 @@
       "company": "unknown",
       "kind": "unknown",
       "verification": "unverified",
-      "requests": 1,
-      "lastSeen": "2026-12-31T17:28:23.924Z",
+      "requests": 2,
+      "lastSeen": "2027-01-01T00:13:25.188Z",
       "category": "E"
     }
   ],
@@ -62,7 +62,7 @@
       "crawler": "unknown",
       "kind": "unknown",
       "verification": "unverified",
-      "requests": 1,
+      "requests": 2,
       "category": "E"
     },
     {
@@ -2132,9 +2132,9 @@
       "kind": "unknown",
       "verification": "unverified",
       "path": "/history/2026-12-10/",
-      "requests": 1,
+      "requests": 2,
       "firstSeen": "2026-12-19T12:16:26.911Z",
-      "lastSeen": "2026-12-19T12:16:26.911Z",
+      "lastSeen": "2027-01-01T00:13:25.188Z",
       "category": "E"
     },
     {
